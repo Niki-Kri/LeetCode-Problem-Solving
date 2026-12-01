@@ -403,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0398-random-pick-index](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0398-random-pick-index) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -492,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1201-ugly-number-iii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3934-smallest-unique-subarray](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/3934-smallest-unique-subarray) |
@@ -594,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Memoization
 |  |
@@ -969,11 +972,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0149-max-points-on-a-line) |
 | [0365-water-and-jug-problem](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0149-max-points-on-a-line) |
 | [0365-water-and-jug-problem](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1201-ugly-number-iii) |
 ## Data Stream
 |  |
 | ------- |
@@ -983,6 +988,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Range Minimum/Maximum Query
 |  |
@@ -1053,4 +1059,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
