@@ -717,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -747,6 +748,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0909-snakes-and-ladders](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0909-snakes-and-ladders) |
 | [1202-smallest-string-with-swaps](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -940,6 +942,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0210-course-schedule-ii) |
 | [0399-evaluate-division](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0399-evaluate-division) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Shortest Path
 |  |
 | ------- |
@@ -961,10 +964,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0210-course-schedule-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/0207-course-schedule) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Niki-Kri/LeetCode-Problem-Solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Bidirectional Search
 |  |
 | ------- |
